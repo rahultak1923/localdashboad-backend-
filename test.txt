@@ -1,0 +1,1 @@
+mongodb+srv://rahultak1923_db_user:X9aBDaB6i3qxSnda@cluster0.rhbmy9z.mongodb.net/employee_portal?retryWrites=true&w=majority
