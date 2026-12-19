@@ -10,7 +10,7 @@ const { protect, adminOnly } = require("../middleware/authMiddleware");
 
 // Sirf authenticated Admins hi in routes ko access kar sakte hain
 router.route("/")
-  .get(protect, adminOnly, getAllEmployees)
+  .get(protect, getAllEmployees)
   .post(protect, adminOnly, createEmployee);
 
 router.route("/:id")
